@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boda de Sofía & Alejandro - 18 de Octubre, 2026</title>
+    <meta name="description" content="Acompáñanos a celebrar la boda de Sofía & Alejandro el sábado 18 de octubre de 2026 en Zapopan, Jalisco.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-decorations">
+            <div class="decor leaf-1">🍃</div>
+            <div class="decor flower-1">🌸</div>
+            <div class="decor leaf-2">🌿</div>
+            <div class="decor flower-2">✨</div>
+        </div>
+        <div class="hero-content">
+            <h1 class="reveal-text">Sofía & Alejandro</h1>
+            <p class="hero-date">Sábado 18 de Octubre de 2026</p>
+            <div class="scroll-indicator">
+                <span>Desliza para ver más</span>
+                <div class="arrow"></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="welcome section-padding">
+            <div class="container fade-in">
+                <p class="quote">“Nos encantaría celebrar este momento tan especial contigo.”</p>
+            </div>
+        </section>
+
+        <section class="logistics section-padding">
+            <div class="container grid stagger-container">
+                <div class="logistics-item fade-in">
+                    <i class="icon">✨</i>
+                    <h2>Ceremonia</h2>
+                    <p class="time">5:00 PM</p>
+                    <p class="location">Capilla San Gabriel</p>
+                </div>
+                <div class="logistics-item fade-in">
+                    <i class="icon">🥂</i>
+                    <h2>Recepción</h2>
+                    <p class="time">7:00 PM</p>
+                    <p class="location">Jardín Las Palmeras</p>
+                </div>
+            </div>
+            <div class="address-box fade-in">
+                <h3>Dirección</h3>
+                <p>Av. Bosques del Lago 245<br>Zapopan, Jalisco</p>
+            </div>
+        </section>
+
+        <section class="extra-info section-padding glass">
+            <div class="container">
+                <div class="dress-code fade-in">
+                    <h2>Código de Vestimenta</h2>
+                    <p class="tag">Formal Elegante</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="program section-padding">
+            <div class="container">
+                <h2 class="section-title fade-in">Programa del Evento</h2>
+                <div class="timeline-wrapper">
+                    <div class="timeline-path"></div>
+                    <div class="timeline stagger-container">
+                        <div class="timeline-item fade-in">
+                            <span class="time">5:00 PM</span>
+                            <span class="event">Ceremonia</span>
+                        </div>
+                        <div class="timeline-item fade-in">
+                            <span class="time">6:00 PM</span>
+                            <span class="event">Cóctel de bienvenida</span>
+                        </div>
+                        <div class="timeline-item fade-in">
+                            <span class="time">7:00 PM</span>
+                            <span class="event">Cena</span>
+                        </div>
+                        <div class="timeline-item fade-in">
+                            <span class="time">8:30 PM</span>
+                            <span class="event">Primer baile</span>
+                        </div>
+                        <div class="timeline-item fade-in">
+                            <span class="time">9:00 PM</span>
+                            <span class="event">Fiesta</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="rsvp" class="rsvp section-padding">
+            <div class="container">
+                <div class="rsvp-card fade-in">
+                    <h2 class="section-title">Confirmación de Asistencia</h2>
+                    <p class="rsvp-deadline">Favor de confirmar antes del 30 de septiembre de 2026</p>
+                    
+                    <form id="rsvp-form" class="rsvp-form">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo</label>
+                            <input type="text" id="name" name="name" required placeholder="Tu nombre y el de tus acompañantes">
+                        </div>
+                        <div class="form-group">
+                            <label for="attendance">¿Asistirás?</label>
+                            <select id="attendance" name="attendance" required>
+                                <option value="" disabled selected>Selecciona una opción</option>
+                                <option value="yes">Sí, con gusto asistiré</option>
+                                <option value="no">Lo siento, no podré asistir</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Número de Personas</label>
+                            <input type="number" id="guests" name="guests" min="1" max="10" value="1">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje (Opcional)</label>
+                            <textarea id="message" name="message" rows="3" placeholder="Restricciones alimenticias u otro comentario"></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Enviar Confirmación</button>
+                    </form>
+                    <div id="form-feedback" class="form-feedback hidden"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section-padding">
+            <div class="container fade-in">
+                <h2>Contacto</h2>
+                <a href="https://wa.me/523355558899" class="whatsapp-link" target="_blank">
+                    <span class="whatsapp-icon"></span> WhatsApp: +52 33 5555 8899
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Sofía & Alejandro</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>
